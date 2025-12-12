@@ -1,0 +1,5 @@
+{
+  "name": "Lični Kuvar",
+  "description": "Upload a photo of your fridge, and let Gemini identify ingredients and suggest delicious recipes.",
+  "requestFramePermissions": []
+}
